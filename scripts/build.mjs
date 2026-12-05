@@ -1,6 +1,7 @@
 import { readdir, readFile, writeFile, cp, mkdir, rm } from 'node:fs/promises';
 import path from 'node:path';
 import { validateAll } from './validate-data.mjs';
+import { serviceCards, servicePages } from './service-pages.mjs';
 
 validateAll();
 
@@ -19,7 +20,7 @@ const sections = {
   'financial-district.html': 'areas',
 };
 const detailPages = ['methodology.html', 'gachibowli.html', 'kondapur.html', 'financial-district.html'];
-const scripts = ['script.js', 'raven.js', 'contact.js', 'citizen-guide.js', 'site-navigation.js'];
+const scripts = ['script.js', 'raven.js', 'contact.js', 'citizen-guide.js', 'site-navigation.js', 'service-guide.js'];
 
 await rm(out, { recursive: true, force: true });
 await mkdir(out, { recursive: true });
@@ -36,13 +37,18 @@ for (const entry of await readdir(root, { withFileTypes: true })) {
     if (section === 'map') pageHeader = pageHeader.replace('property-map.html#community', '#community');
     const html = await readFile(source, 'utf8');
     await writeFile(destination, html.replace('<!-- site-header -->', () => pageHeader)
-      .replace('<!-- property-explorer -->', () => explorer));
+      .replace('<!-- property-explorer -->', () => explorer)
+      .replace('<!-- everyday-services -->', () => serviceCards()));
   } else if (/\.(css|svg)$/.test(name) || scripts.includes(name)) {
     await cp(source, destination);
   }
+}
+for (const [name, html] of servicePages()) {
+  const pageHeader = header.replace('data-nav="guides"', 'data-nav="guides" aria-current="location"');
+  await writeFile(path.join(out, name), html.replace('<!-- site-header -->', () => pageHeader));
 }
 for (const name of ['data', 'images', 'vendor']) {
   await cp(path.join(root, name), path.join(out, name), { recursive: true });
 }
 
-console.log('Raven built into dist; server source, tests, and setup files excluded.');
+console.log('Hyderabad Everyday built into dist; five service journeys included.');

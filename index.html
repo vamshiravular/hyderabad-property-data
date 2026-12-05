@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#173c37">
   <meta name="description" content="Explore the Hyderabad property map and find government services. Get simple guides in English and Telugu for land registration, certificates, benefits, licences, and public offices.">
-  <title>Hyderabad Citizen Guide · Raven</title>
-  <link rel="icon" href="images/raven.svg" type="image/svg+xml">
+  <title>Hyderabad Everyday | City services, documents &amp; neighbourhoods</title><meta property="og:title" content="Hyderabad Everyday"><meta property="og:description" content="Simple English and Telugu guides to city services, documents and neighbourhoods."><meta property="og:type" content="website"><meta property="og:site_name" content="Hyderabad Everyday">
+  <link rel="icon" href="images/everyday.svg" type="image/svg+xml">
   <link rel="stylesheet" href="vendor/leaflet.css">
   <link rel="stylesheet" href="raven.css">
   <link rel="stylesheet" href="citizen-guide.css">
@@ -14,15 +14,16 @@
   <script defer src="contact.js"></script>
   <script defer src="raven.js"></script>
   <script defer src="citizen-guide.js"></script>
-<link rel="stylesheet" href="site-header.css"><script defer src="site-navigation.js"></script></head>
-<body>
+<link rel="stylesheet" href="site-header.css"><script defer src="site-navigation.js"></script><link rel="stylesheet" href="everyday.css"></head>
+<body class="everyday-site">
   <a class="skip-link" href="#main"><span lang="en">Skip to content</span><span lang="te">ప్రధాన విషయానికి వెళ్లండి</span></a>
   <!-- site-header -->
   <main id="main">
+<section class="wide everyday-welcome" aria-labelledby="welcome-title"><div><p class="eyebrow"><span lang="en">INDEPENDENT · FREE · HYDERABAD</span><span lang="te">స్వతంత్రంగా · ఉచితంగా · హైదరాబాద్</span></p><h1 id="welcome-title"><span lang="en">Your city. Your next step.</span><span lang="te">మీ నగరం. మీ తదుపరి అడుగు.</span></h1><p><span lang="en">Clear steps for everyday services, documents and neighbourhoods. Start here. Apply through official portals.</span><span lang="te">పౌర సేవలు, పత్రాలు, ప్రాంతాలపై స్పష్టమైన సమాచారం. ఇక్కడ తెలుసుకోండి. అధికారిక పోర్టళ్లలో దరఖాస్తు చేయండి.</span></p></div><div class="welcome-actions"><a href="#guides"><span lang="en">Find a service</span><span lang="te">సేవను కనుగొనండి</span> ↓</a><a href="#explore"><span lang="en">Explore the map</span><span lang="te">మ్యాప్ చూడండి</span> ↓</a></div></section>
     <section id="explore" class="wide home-map" aria-labelledby="map-heading">
       <div class="home-map-heading">
         <div>
-          <h1 id="map-heading"><span lang="en">Hyderabad property map</span><span lang="te">హైదరాబాద్ ఆస్తుల మ్యాప్</span></h1>
+          <h2 id="map-heading"><span lang="en">Hyderabad property map</span><span lang="te">హైదరాబాద్ ఆస్తుల మ్యాప్</span></h2>
           <p><span lang="en">Explore wards across GHMC, Cyberabad, and Malkajgiri.</span><span lang="te">జీహెచ్‌ఎంసీ, సైబరాబాద్, మల్కాజిగిరి వార్డులను చూడండి.</span></p>
         </div>
         <a href="#guides"><span lang="en">Go to citizen guides</span><span lang="te">పౌర సేవలకు వెళ్లండి</span> <span aria-hidden="true">↓</span></a>
@@ -32,7 +33,7 @@
     <section class="wide directory" id="guides" aria-labelledby="directory-title">
       <div class="directory-intro">
         <div>
-          <h2 id="directory-title"><span lang="en">Citizen guides</span><span lang="te">పౌర సేవల మార్గదర్శిని</span></h2>
+          <h2 id="directory-title"><span lang="en">What do you need to get done?</span><span lang="te">పౌర సేవల మార్గదర్శిని</span></h2>
           <p><span lang="en">Find the documents you need, the steps to follow, and where to apply.</span><span lang="te">కావాల్సిన పత్రాలు, పాటించాల్సిన దశలు, ఎక్కడ దరఖాస్తు చేయాలో తెలుసుకోండి.</span></p>
         </div>
         <div class="language" role="group" aria-label="Language / భాష" data-enhancement hidden>
@@ -43,12 +44,13 @@
           <form class="search" role="search" data-enhancement hidden>
             <label class="sr-only" for="service-search"><span lang="en">Search citizen services</span><span lang="te">పౌర సేవలను వెతకండి</span></label>
             <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
-            <input id="service-search" type="search" placeholder="Try income certificate, EC, or licence" autocomplete="off">
+            <input id="service-search" type="search" placeholder="Try PAN, passport, licence or income certificate" autocomplete="off">
             <button type="submit"><span lang="en">Search</span><span lang="te">వెతకండి</span></button>
           </form>
       <section class="browse" aria-labelledby="browse-title">
         <h2 id="browse-title"><span lang="en">Browse by category</span><span lang="te">విభాగాల వారీగా చూడండి</span></h2>
           <div class="category-grid">
+<a class="category" href="#everyday-services" data-category-link="identity-travel"><span class="category-icon" aria-hidden="true">↗</span><strong><span lang="en">Identity &amp; Travel</span><span lang="te">గుర్తింపు, ప్రయాణం</span></strong><span class="category-arrow" aria-hidden="true">→</span></a>
             <a class="category" href="#land-property" data-category-link="land-property">
               <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-7 9 7M5 9v11h14V9M9 20v-6h6v6"/></svg></span>
               <strong><span lang="en">Land &amp; Property</span><span lang="te">భూమి, ఆస్తులు</span></strong><span class="category-arrow" aria-hidden="true">→</span>
@@ -80,6 +82,7 @@
           </div>
         </div>
         <div id="no-results" class="empty" hidden><p lang="en">No guides match. Try a different search or show all guides.</p><p lang="te">సరిపోలే సేవలు లేవు. మరో పదంతో వెతకండి లేదా అన్ని సేవలను చూడండి.</p></div>
+        <!-- everyday-services -->
         <section id="land-property" class="guide-group" data-guide-group aria-labelledby="land-property-title">
           <h3 id="land-property-title"><span lang="en">Land &amp; Property</span><span lang="te">భూమి, ఆస్తులు</span></h3>
           <details class="guide" id="register-property" data-search="flat apartment house urban plot sale deed stamp duty pde sro land registration రిజిస్ట్రేషన్ భూమి ఇల్లు">
@@ -172,15 +175,7 @@
         </section>
         <section id="licences" class="guide-group" data-guide-group aria-labelledby="licences-title">
           <h3 id="licences-title"><span lang="en">Licences &amp; Permits</span><span lang="te">లైసెన్సులు, అనుమతులు</span></h3>
-          <details class="guide" id="learner-licence" data-search="driving licence license learners learner rto llr vehicle test slot డ్రైవింగ్ లైసెన్స్ లెర్నర్">
-            <summary><span><strong lang="en">Book a learner’s licence test</strong><strong lang="te">లెర్నర్ లైసెన్స్ పరీక్ష బుక్ చేయండి</strong><span class="guide-summary"><span lang="en">Prepare your papers and choose a test centre and date.</span><span lang="te">పత్రాలు సిద్ధం చేసుకుని పరీక్ష కేంద్రం, తేదీ ఎంచుకోండి.</span></span></span></summary>
-            <div class="guide-body">
-              <div lang="en"><p><strong>Before you start.</strong> Check the vehicle-category age rule. Prepare proof of age and address and any fitness form listed for your case.</p><ol><li>Open the Telangana Transport Department’s learner licence guide and follow its slot-booking link.</li><li>Select the district and test centre, follow the online payment instructions, and save the confirmation.</li><li>Take the documents listed in your instructions to the appointment.</li></ol></div>
-              <div lang="te"><p><strong>ముందుగా సిద్ధం చేసుకోండి.</strong> వాహన రకానికి వర్తించే వయస్సు నిబంధన చూడండి. వయస్సు, చిరునామా ఆధారాలు, అవసరమైతే ఫిట్‌నెస్ పత్రం సిద్ధం చేసుకోండి.</p><ol><li>తెలంగాణ రవాణా శాఖ లెర్నర్ లైసెన్స్ పేజీలో స్లాట్ బుకింగ్ లింక్ తెరవండి.</li><li>జిల్లా, పరీక్ష కేంద్రం ఎంచుకుని, చెల్లింపు సూచనలు పాటించి, బుకింగ్ రసీదు భద్రపరచుకోండి.</li><li>సూచనల్లో పేర్కొన్న పత్రాలను పరీక్షకు తీసుకెళ్లండి.</li></ol></div>
-              <div class="guide-links"><a href="https://www.transport.telangana.gov.in/html/driving-licencel-learners.html"><span lang="en">Transport Department instructions</span><span lang="te">రవాణా శాఖ సూచనలు</span> <span aria-hidden="true">↗</span></a><a href="https://tgtransport.net/TGCFSTONLINE/LL/TestCenter.aspx"><span lang="en">Book a learner test slot</span><span lang="te">పరీక్ష స్లాట్ బుక్ చేయండి</span> <span aria-hidden="true">↗</span></a></div>
-              <p class="guide-meta"><span lang="en">Sources checked</span><span lang="te">మూలాలను పరిశీలించిన తేదీ</span> <time datetime="2026-11-08"><span lang="en">8 November 2026</span><span lang="te">8 నవంబర్ 2026</span></time></p>
-            </div>
-          </details>
+          <details class="guide" id="learner-licence" data-search="learner driving licence license sarathi లెర్నర్ లైసెన్స్"><summary><span><strong lang="en">Learner and driving licence: choose your route</strong><strong lang="te">లెర్నర్, డ్రైవింగ్ లైసెన్స్: సరైన సేవ ఎంచుకోండి</strong><span class="guide-summary"><span lang="en">Telangana's online-services notice directs licensing applicants to Sarathi.</span><span lang="te">లైసెన్స్ సేవలకు సారథి వాడాలని తెలంగాణ ఆన్‌లైన్ సేవల నోటీసు సూచిస్తుంది.</span></span></span></summary><div class="guide-body"><p lang="en">Select Telangana on Sarathi, choose the appropriate learner or driving-licence service, and follow the current document and appointment instructions.</p><p lang="te">సారథిలో తెలంగాణ ఎంచుకుని లెర్నర్ లేదా డ్రైవింగ్ లైసెన్స్ సేవలో ప్రస్తుత పత్రాలు, అపాయింట్‌మెంట్ సూచనలు పాటించండి.</p><div class="guide-links"><a href="driving-licence.html"><span lang="en">Read the full guide and checklist</span><span lang="te">పూర్తి గైడ్, పత్రాల జాబితా చూడండి</span> →</a><a href="https://sarathi.parivahan.gov.in/">Sarathi ↗</a><a href="https://www.tstransport.in/tgcfstonline/home.aspx"><span lang="en">Official Telangana notice</span><span lang="te">అధికారిక తెలంగాణ నోటీసు</span> ↗</a></div><p class="guide-meta"><span lang="en">Sources checked 5 December 2026</span><span lang="te">మూలాల పరిశీలన: 5 డిసెంబర్ 2026</span></p></div></details>
           <details class="guide" id="trade-licence" data-search="business shop trade licence license ghmc cyberabad malkajgiri renewal వ్యాపార లైసెన్స్ ట్రేడ్ లైసెన్స్">
             <summary><span><strong lang="en">Apply for a municipal trade licence</strong><strong lang="te">మున్సిపల్ ట్రేడ్ లైసెన్స్‌కు దరఖాస్తు చేయండి</strong><span class="guide-summary"><span lang="en">Find the corporation that handles your business address.</span><span lang="te">మీ వ్యాపార చిరునామాకు సంబంధించిన మున్సిపల్ కార్పొరేషన్‌ను గుర్తించండి.</span></span></span></summary>
             <div class="guide-body">
@@ -208,9 +203,9 @@
   </main>
   <footer class="citizen-footer">
     <div class="wide footer-inner">
-      <p lang="en"><strong>Hyderabad Citizen Guide · Raven</strong><br>An independent guide. Applications and payments happen on the official portals.</p>
-      <p lang="te"><strong>హైదరాబాద్ పౌర సేవల మార్గదర్శిని · రేవెన్</strong><br>ఇది స్వతంత్ర మార్గదర్శిని. దరఖాస్తులు, చెల్లింపులు అధికారిక పోర్టళ్లలో చేయండి.</p>
-      <a href="contact.html"><span lang="en">Contact Raven</span><span lang="te">రేవెన్‌ను సంప్రదించండి</span></a>
+      <p lang="en"><strong>Hyderabad Everyday</strong><br>An independent guide. Applications and payments happen on the official portals.</p>
+      <p lang="te"><strong>హైదరాబాద్ ఎవ్రీడే</strong><br>ఇది స్వతంత్ర మార్గదర్శిని. దరఖాస్తులు, చెల్లింపులు అధికారిక పోర్టళ్లలో చేయండి.</p>
+      <a href="contact.html"><span lang="en">Contact Hyderabad Everyday</span><span lang="te">సంప్రదించండి</span></a>
     </div>
   </footer>
 </body>

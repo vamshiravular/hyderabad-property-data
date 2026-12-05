@@ -13,8 +13,8 @@ const categories = [...document.querySelectorAll('[data-category-link]')];
 const groups = [...document.querySelectorAll('[data-guide-group]')];
 const languageButtons = [...document.querySelectorAll('[data-language]')];
 const normalize = value => value.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{M}\p{N}]+/gu, ' ').trim();
-const entries = [...guides.querySelectorAll('details')].map(guide => {
-  const summary = [...guide.querySelectorAll('summary [lang]')].map(element => element.textContent);
+const entries = [...guides.querySelectorAll('details, [data-service-entry]')].map(guide => {
+  const summary = [...guide.querySelectorAll('summary [lang], strong [lang]')].map(element => element.textContent);
   return {
     guide,
     terms: normalize([...summary, guide.dataset.search].join(' ')).split(' '),
@@ -26,12 +26,12 @@ function updateResults() {
   const tokens = normalize(search.value).split(' ').filter(Boolean);
   let shown = 0;
   for (const { guide, terms } of entries) {
-    const inCategory = !activeCategory || guide.closest('[data-guide-group]').id === activeCategory;
+    const inCategory = !activeCategory || guide.closest('[data-guide-group]').id === activeCategory || guide.dataset.serviceCategory === activeCategory;
     guide.hidden = !inCategory || !tokens.every(token => terms.some(term => token.length < 3 ? term === token : term.startsWith(token)));
     if (!guide.hidden) shown++;
   }
   for (const group of groups) {
-    group.hidden = !group.querySelector('details:not([hidden])');
+    group.hidden = !group.querySelector('details:not([hidden]), [data-service-entry]:not([hidden])');
   }
   for (const category of categories) {
     if (category.dataset.categoryLink === activeCategory) {
@@ -52,6 +52,7 @@ function setLanguage(language) {
   for (const button of languageButtons) {
     button.setAttribute('aria-pressed', String(button.dataset.language === language));
   }
+  try { localStorage.setItem('hyderabad-everyday-language', language); } catch {}
   updateResults();
 }
 
@@ -89,4 +90,6 @@ clearFilter.addEventListener('click', () => {
 
 guideHeading.tabIndex = -1;
 for (const element of document.querySelectorAll('[data-enhancement]')) element.hidden = false;
-setLanguage('en');
+let savedLanguage = 'en';
+try { if (localStorage.getItem('hyderabad-everyday-language') === 'te') savedLanguage = 'te'; } catch {}
+setLanguage(savedLanguage);

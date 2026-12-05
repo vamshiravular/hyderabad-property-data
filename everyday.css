@@ -1,0 +1,84 @@
+:root { --everyday-green:#173c37; --everyday-muted:#56685f; --everyday-line:#dce3dc; --everyday-paper:#f6f6f0; }
+body.everyday-site { background:var(--everyday-paper); color:#203833; }
+.everyday-site [hidden] { display:none!important; }
+.everyday-site :is(.everyday-welcome,.guide-top,.journey-layout,.everyday-footer) [lang="te"]:not(button),
+:root[lang="te"] .everyday-site :is(.everyday-welcome,.guide-top,.journey-layout,.everyday-footer) [lang="en"]:not(button) { display:none; }
+:root[lang="te"] .everyday-site :is(.everyday-welcome,.guide-top,.journey-layout,.everyday-footer) [lang="te"] { display:inline; }
+.everyday-welcome { padding-top:28px; padding-bottom:22px; display:flex; justify-content:space-between; align-items:center; gap:20px; }
+.everyday-welcome .eyebrow { color:#526b5c; font-size:10px; letter-spacing:.13em; margin-bottom:7px; }
+.everyday-welcome h1 { font-size:clamp(29px,3.5vw,46px); line-height:1.12; letter-spacing:-1.6px; font-weight:650; }
+.everyday-welcome p:not(.eyebrow) { color:var(--everyday-muted); margin-top:8px; font-size:14px; max-width:65ch; }
+.welcome-actions { display:flex; gap:8px; flex-wrap:wrap; }
+.welcome-actions a { padding:11px 17px; border-radius:7px; border:1px solid #c5d2c7; color:#173c37; white-space:nowrap; font-weight:650; }
+.welcome-actions a:first-child { background:#173c37; color:white; border-color:#173c37; }
+.everyday-site .home-map { padding-top:0; }
+.everyday-site .home-map-heading h2 { font-size:20px; letter-spacing:-.6px; }
+.everyday-site .home-map-heading p { font-size:12px; }
+.everyday-site .home-map-heading a { font-size:12px; }
+.everyday-site .directory { padding-top:32px; }
+.everyday-site .directory-intro h2 { font-size:32px; }
+.everyday-site .directory .search { max-width:none; margin-top:18px; box-shadow:0 4px 15px #173c3705; border-radius:10px; }
+.everyday-site .directory .search input { height:48px; }
+.everyday-site .guide-section { border-top:0; margin-top:20px; padding-top:0; }
+.service-card-grid { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:12px; margin:12px 0 24px; }
+.service-card { display:flex; flex-direction:column; border:1px solid #d8e1d7; border-radius:12px; background:#fffdf8; padding:21px 17px 18px; color:#203833; min-height:235px; transition:transform .15s,border-color .15s; }
+.service-card:hover { transform:translateY(-3px); border-color:#527763; }
+.service-icon { display:grid; place-items:center; width:48px; height:48px; border-radius:12px; background:#e8eee4; color:#254f41; margin-bottom:18px; }
+.service-card:nth-child(2) .service-icon { background:#f6ead4; color:#8b5a20; }
+.service-card:nth-child(3) .service-icon { background:#e4edef; color:#31596c; }
+.service-card:nth-child(4) .service-icon { background:#eee7ef; color:#704f7a; }
+.service-card:nth-child(5) .service-icon { background:#f2e8de; color:#875e3a; }
+.service-card strong { font-size:17px; line-height:1.35; }
+.service-description { color:#56685f; font-size:12px; line-height:1.65; margin:9px 0 17px; }
+.service-card-action { margin-top:auto; font-size:12px; font-weight:750; display:flex; justify-content:space-between; gap:5px; }
+.category-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.everyday-group h3 { font-size:17px; }
+.guide-top { padding-top:25px; padding-bottom:26px; }
+.breadcrumbs { display:flex; align-items:center; gap:10px; flex-wrap:wrap; font-size:12px; color:#56685f; margin-bottom:24px; }
+.breadcrumbs a { color:#315c4e; }
+.guide-heading-row { display:flex; align-items:center; justify-content:space-between; gap:20px; }
+.guide-heading-row h1 { font-size:clamp(33px,4.4vw,54px); letter-spacing:-1.8px; line-height:1.2; margin:10px 0; font-weight:650; }
+.guide-heading-row .eyebrow { font-size:10px; color:#56685f; text-transform:uppercase; letter-spacing:.08em; }
+.guide-lead { color:#56685f; font-size:16px; max-width:65ch; }
+.guide-independent { margin-top:20px; background:#e8eee4; border-left:3px solid #527763; padding:10px 14px; font-size:12px; border-radius:0 6px 6px 0; }
+.journey-layout { display:grid; grid-template-columns:240px minmax(0,1fr); gap:40px; align-items:start; padding-bottom:50px; }
+.journey-aside { position:sticky; top:95px; padding:20px 0; }
+.journey-aside .eyebrow { color:#56685f; font-size:10px; margin-bottom:12px; }
+.journey-aside nav { display:flex; flex-direction:column; gap:3px; margin-bottom:24px; }
+.journey-aside nav a { color:#315347; padding:7px 10px; border-left:2px solid #dce3dc; font-size:13px; }
+.journey-aside nav a:hover { border-color:#315347; background:#e8eee4; }
+.official-button { display:flex; gap:9px; align-items:center; justify-content:space-between; background:#173c37; color:white; border-radius:7px; padding:12px 14px; font-weight:700; font-size:12px; }
+.official-button:hover { background:#28584a; }
+.journey-aside small { display:block; margin-top:7px; color:#56685f; font-size:10px; overflow-wrap:anywhere; }
+.print-guide { margin-top:16px; padding:7px 0; color:#315347; text-decoration:underline; font-size:12px; }
+.journey-content { background:#fffdf8; border:1px solid #dce3dc; border-radius:14px; padding:8px 32px; min-width:0; }
+.journey-section { padding:24px 0; border-bottom:1px solid #e3e8e0; scroll-margin-top:100px; }
+.journey-section h2 { font-size:22px; letter-spacing:-.5px; line-height:1.35; margin-bottom:13px; font-weight:650; }
+.journey-section p,.journey-section li { font-size:14px; line-height:1.9; color:#43584e; }
+.route-options { display:grid; gap:10px; }
+.route-options p { background:#f1f3eb; padding:12px 15px; border-radius:7px; }
+.journey-section .check-hint { font-size:12px; color:#64736b; margin-bottom:12px; }
+.check-item { display:flex; align-items:flex-start; gap:12px; padding:13px 0; border-bottom:1px dashed #dce3dc; font-size:14px; line-height:1.8; cursor:pointer; }
+.check-item input { flex:none; width:19px; height:19px; accent-color:#173c37; margin-top:4px; }
+.check-item:has(input:checked) { color:#3c6a52; }
+.journey-section .check-count { margin-top:10px; font-size:12px; color:#315347; font-weight:650; }
+.journey-steps { list-style:none; padding:0; margin:0; counter-reset:step; }
+.journey-steps li { counter-increment:step; position:relative; padding-left:46px; margin-bottom:16px; min-height:32px; }
+.journey-steps li::before { content:counter(step,decimal-leading-zero); position:absolute; left:0; top:2px; font-size:12px; background:#e8eee4; color:#315347; width:30px; height:30px; display:grid; place-items:center; border-radius:50%; font-weight:750; }
+.source-links { list-style:none; padding:0; margin:14px 0 0; }
+.source-links li { padding:9px 0; }
+.source-links a { color:#315c4e; text-decoration:underline; overflow-wrap:anywhere; }
+.source-links small { display:block; font-size:11px; color:#68776f; overflow-wrap:anywhere; }
+.journey-section .source-date { font-size:12px; }
+.journey-bottom { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; padding:24px 0; font-size:12px; }
+.journey-bottom a { color:#315c4e; }
+.everyday-footer { border-top:1px solid #dce3dc; padding-top:24px; padding-bottom:30px; font-size:12px; color:#56685f; }
+.everyday-footer strong { color:#203833; font-size:16px; }
+.everyday-footer p { margin:7px 0; }
+.everyday-footer a { color:#315c4e; }
+:root[lang="te"] :is(.guide-heading-row h1,.everyday-welcome h1,.journey-section h2) { letter-spacing:normal; }
+@media(max-width:1100px) { .service-card-grid { grid-template-columns:repeat(3,minmax(0,1fr)); } .service-card { min-height:215px; } }
+@media(max-width:780px) { .everyday-welcome,.guide-heading-row { align-items:start; flex-direction:column; gap:16px; } .everyday-welcome h1 { letter-spacing:-1px; } .journey-layout { grid-template-columns:1fr; gap:18px; } .journey-aside { position:static; padding:0; } .journey-aside nav { flex-direction:row; flex-wrap:wrap; gap:5px; margin-bottom:16px; } .journey-aside nav a { padding:6px 9px; border:1px solid #dce3dc; border-radius:5px; font-size:12px; } .journey-content { padding:4px 20px; } .guide-top { padding-bottom:18px; } .journey-section { scroll-margin-top:160px; } .official-button { max-width:380px; } }
+@media(max-width:540px) { .service-card-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; } .service-card { padding:15px 13px; min-height:220px; } .service-card strong { font-size:16px; } .category-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .everyday-site .directory-intro h2 { font-size:27px; } .welcome-actions a { font-size:12px; padding:9px 12px; } .everyday-welcome { padding-top:20px; } .guide-heading-row h1 { letter-spacing:-1px; } .journey-content { padding:0 16px; } .journey-section h2 { font-size:20px; } }
+@media(prefers-reduced-motion:reduce) { .service-card { transition:none; } }
+@media print { .raven-site-header,.journey-aside,.language,.journey-bottom,.everyday-footer { display:none!important; } .journey-layout { display:block; } .journey-content { border:0; padding:0; } .wide { padding:0 15px; } .journey-section { break-inside:avoid; } body.everyday-site { background:white; } .guide-independent { background:white; } }
